@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30
+
+- Removed the starter window-count example from A4. The local runner now produces corridor-capacity outputs only.
+
 ## 2026-11-23
 
 - Registered the corridor-capacity analysis in the course template's local runner.

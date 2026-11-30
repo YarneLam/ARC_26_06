@@ -43,7 +43,7 @@ python runall.py '..\IFC\26-08-D-Arch - Copy.ifc'
 
 Open the new run folder in `corridor_capacity/results/`. It contains `corridor_capacity.xlsx` and `result.json`. In Excel, **Capacity** shows the comparison and has yellow cells for testing different loads. **Storeys** shows which levels were covered. **Room loads** shows where the occupant estimates came from. The JSON includes the doorway matches and the coordinates of each narrow section.
 
-Use `--segment` to repeat the first test on a single stretch of Corridor 2L. The default command checks the whole IFC. The separate window count is the example analysis from the course starter.
+Use `--segment` to repeat the first test on a single stretch of Corridor 2L. The default command checks the whole IFC.
 
 ## Sharing a run
 
