@@ -1,6 +1,6 @@
 # A2 – IFC Corridor Flow Capacity Check: Building 2608
 
-## A2a – About Our Group
+## A2a: About your group
 
 **Group members:** Yasmin Ayad Hussein Al-Seelawi, Albert Manzanares Fernández, Yarne Lambrechts
 
@@ -12,7 +12,7 @@
 
 ---
 
-## A2b – Identify Claim
+## A2b: Identify Claim
 
 **Selected building report:** Building #2608
 
@@ -32,7 +32,7 @@ The exact claim and acceptance criteria will be confirmed against Report 2608.
 
 ---
 
-## A2c – Use Case
+## A2c: Use Case
 
 ### How will the claim be checked?
 
@@ -93,7 +93,7 @@ The whole-use-case BPMN diagram should show the process from selecting the build
 
 ---
 
-## A2d – Scope the Use Case
+## A2d: Scope the Use Case
 
 The new tool is scoped to the part of the whole use case that automates the extraction and processing of IFC information for the people-flow occupancy and corridor flow-capacity check.
 
