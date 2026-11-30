@@ -27,8 +27,19 @@
 
 
 ### 1.2 Yarne – Individual Reflection
+Before this course, I had only taken one course in my bachelor where I used Python, so my programming knowledge was limited. I had almost never heard of BIM or IFC. My expectation was to learn how a model can contain information, which types of information are present, and how we can use that information.
 
+During the course, I learned the basics of OpenBIM, IFC and IfcOpenShell. I now understand what they are and what possibilities and limitations they have.
 
+A4 was the most educational assignment for me. We created a complete tool, and it was satisfying to see it work. The structure of the code behind it was also complex and interesting, so it was very useful to work through it.
+
+My understanding of Python has grown, especially in a building-related context. Before, my knowledge was fairly general. Now I can read, adjust and write code myself, although I prefer to have some help and enough time. We definitely used AI during the course. Tools that can help with troubleshooting or give a starting point for the code are very handy. However, I always tried to understand the code afterwards, so I was not just copying it.
+
+In the beginning, it was difficult to follow the lectures because I had no prior knowledge of BIM. After a while, this became easier.
+
+Our group worked well together. We took turns doing the tasks and corrected or added to each other's work. This worked well, and everyone did their tasks very well, so I would not change much. We had a lot of freedom in this course, but with enough discipline this works fine. The guidance from the TAs was good, and it was sometimes needed, because there was quite often some confusion.
+
+I expect that I will still come across BIM in the future, but I do not know if I will do much coding myself. I will definitely take the knowledge from this course with me, especially the understanding of building models.
 
 
 
@@ -118,7 +129,7 @@ The project demonstrated how automated BIM analysis can support design decisions
 
 
 
-Therefore, we consider the tool useful for identifying potential issues rather than providing a complete fire-safety assessment.
+Therefore, we consider the tool useful for identifying potential issues rather than providing a complete flow capacity assessment.
 
 
 
