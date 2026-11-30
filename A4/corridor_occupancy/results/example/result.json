@@ -1,0 +1,1430 @@
+{
+  "model": {
+    "ifc_header_name": "26-08-D-Arch.ifc",
+    "ifc_export_timestamp": "2026-06-23T07:43:47+01:00",
+    "schema": "IFC4X3_ADD2"
+  },
+  "corridors": {
+    "1d$zyiFwTD18ecY2Wb_gr1": {
+      "corridor_guid": "1d$zyiFwTD18ecY2Wb_gr1",
+      "corridor": "Corridor GF",
+      "storey": "00. GF",
+      "room_assignment": "inferred_direct_rooms",
+      "assigned_room_guids": [
+        "0NvkIxL9543gm1Ybt40die",
+        "0xqmlVsxvERPYz36u5g8zd",
+        "1DKenftEz3JPcXoCnCH_8q",
+        "1DKenftEz3JPcXoCnCH_8w",
+        "2m84a8xaTFev2JpBGgA_PV",
+        "3E2ywdpnT4JAZl5oe7c8Db",
+        "3GK9N6qC1Bvg8LhM0OVEjf",
+        "3GK9N6qC1Bvg8LhM0OVEoN"
+      ],
+      "door_links": [
+        {
+          "door_guid": "1f5_KsV018fAeRjdYv7w_o",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            9.3069,
+            18.8639
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2m84a8xaTFev2JpBGgA_PV"
+            ],
+            [
+              "2m84a8xaTFev2JpBGgA_PV"
+            ]
+          ],
+          "adjacent_space_guid": null,
+          "status": "needs_review"
+        },
+        {
+          "door_guid": "2P2i50NC133QF28onXbhqn",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            21.0167,
+            30.4352
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "3GK9N6qC1Bvg8LhM0OVEoN"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "3GK9N6qC1Bvg8LhM0OVEoN",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2PduSwQSX5rvVfj5EFihBA",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            35.4259,
+            22.8405
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0NvkIxL9543gm1Ybt40die"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40die",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2W0EwDI3b38PUf4FcnAJEw",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            13.48,
+            5.7836
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "3GK9N6qC1Bvg8LhM0OVEjf"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "3GK9N6qC1Bvg8LhM0OVEjf",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2W0EwDI3b38PUf4FcnAJRJ",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            16.5401,
+            4.848
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ],
+            [
+              "1DKenftEz3JPcXoCnCH_8w"
+            ]
+          ],
+          "adjacent_space_guid": "1DKenftEz3JPcXoCnCH_8w",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2W0EwDI3b38PUf4FcnAJSR",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            31.841,
+            0.17
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1DKenftEz3JPcXoCnCH_8q"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "1DKenftEz3JPcXoCnCH_8q",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2W0EwDI3b38PUf4FcnAJTT",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            25.7159,
+            2.0427
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1DKenftEz3JPcXoCnCH_8w"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "1DKenftEz3JPcXoCnCH_8w",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2W0EwDI3b38PUf4FcnAJV7",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            53.267,
+            -6.3806
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ],
+            [
+              "1DKenftEz3JPcXoCnCH_8q"
+            ]
+          ],
+          "adjacent_space_guid": "1DKenftEz3JPcXoCnCH_8q",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2W0EwDI3b38PUf4FcnAJv$",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            4.1876,
+            8.8914
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "3GK9N6qC1Bvg8LhM0OVEjf"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "3GK9N6qC1Bvg8LhM0OVEjf",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2W0EwDI3b38PUf4FcnAJxc",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            59.4572,
+            -8.0062
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ],
+            [
+              "1DKenftEz3JPcXoCnCH_8q"
+            ]
+          ],
+          "adjacent_space_guid": "1DKenftEz3JPcXoCnCH_8q",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1B5",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            30.7772,
+            2.2656
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0NvkIxL9543gm1Ybt40die"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40die",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1Lr",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            10.1505,
+            8.5718
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2m84a8xaTFev2JpBGgA_PV"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "2m84a8xaTFev2JpBGgA_PV",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1Xq",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            48.1345,
+            -2.8005
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0NvkIxL9543gm1Ybt40die"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40die",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1Xr",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            20.8981,
+            5.5265
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0xqmlVsxvERPYz36u5g8zd"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "0xqmlVsxvERPYz36u5g8zd",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1Y0",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            50.7643,
+            -3.6045
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "3E2ywdpnT4JAZl5oe7c8Db"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "3E2ywdpnT4JAZl5oe7c8Db",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1tJ",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            23.2227,
+            4.8158
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0NvkIxL9543gm1Ybt40die"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40die",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1x_",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            41.5838,
+            -0.7978
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ],
+            [
+              "0NvkIxL9543gm1Ybt40die"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40die",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3RcFylpqDCoB7Ar27OW1yw",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            38.5236,
+            0.1378
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0NvkIxL9543gm1Ybt40die"
+            ],
+            [
+              "1d$zyiFwTD18ecY2Wb_gr1"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40die",
+          "status": "inferred"
+        }
+      ],
+      "rooms": [
+        {
+          "room_guid": "3GK9N6qC1Bvg8LhM0OVEoN",
+          "room": "Bicyle Hub",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "0xqmlVsxvERPYz36u5g8zd",
+          "room": "Exit Stair B GF",
+          "status": "Circulation, shafts, and reference areas",
+          "detail": "Circulation or shaft space. No separate room load assigned.",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "1DKenftEz3JPcXoCnCH_8w",
+          "room": "Fabrication Laboratory (Fab Lab)",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3E2ywdpnT4JAZl5oe7c8Db",
+          "room": "Shaft C",
+          "status": "Circulation, shafts, and reference areas",
+          "detail": "Circulation or shaft space. No separate room load assigned.",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3GK9N6qC1Bvg8LhM0OVEjf",
+          "room": "Storage GF",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "1DKenftEz3JPcXoCnCH_8q",
+          "room": "Student Area (Entertaiment Zone)",
+          "status": "Modeled chair estimates",
+          "people_min": 16,
+          "people_max": 16,
+          "detail": "16 people estimated from 16 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "0NvkIxL9543gm1Ybt40die",
+          "room": "Technical & Utility Room",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2m84a8xaTFev2JpBGgA_PV",
+          "room": "Unisex Toilet GF",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        }
+      ],
+      "known_room_load_people": [
+        16,
+        16
+      ],
+      "rooms_missing_occupancy_guids": [
+        "3GK9N6qC1Bvg8LhM0OVEoN",
+        "1DKenftEz3JPcXoCnCH_8w",
+        "3GK9N6qC1Bvg8LhM0OVEjf",
+        "0NvkIxL9543gm1Ybt40die",
+        "2m84a8xaTFev2JpBGgA_PV"
+      ]
+    },
+    "2sMf908GL15upIgWgLRXba": {
+      "corridor_guid": "2sMf908GL15upIgWgLRXba",
+      "corridor": "Corridor 1L",
+      "storey": "01. 1L",
+      "room_assignment": "inferred_direct_rooms",
+      "assigned_room_guids": [
+        "0NvkIxL9543gm1Ybt40a8Z",
+        "0NvkIxL9543gm1Ybt40df$"
+      ],
+      "door_links": [
+        {
+          "door_guid": "0LT0fX$7HCRwqdwA3MNP1z",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            7.9611,
+            20.9347
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0NvkIxL9543gm1Ybt40a8Z"
+            ],
+            [
+              "2sMf908GL15upIgWgLRXba"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40a8Z",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0bpiomZ4rD8u0Q6A5Lp$Xb",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            69.1895,
+            7.2895
+          ],
+          "candidate_space_guids_by_side": [
+            [],
+            [
+              "2sMf908GL15upIgWgLRXba"
+            ]
+          ],
+          "adjacent_space_guid": null,
+          "status": "needs_review"
+        },
+        {
+          "door_guid": "0ty7PGjbb1A8lQ_gCIho$M",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            7.7278,
+            26.0802
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2sMf908GL15upIgWgLRXba"
+            ],
+            []
+          ],
+          "adjacent_space_guid": null,
+          "status": "needs_review"
+        },
+        {
+          "door_guid": "2drf8LgNz5oOv4llnXAnmI",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            60.888,
+            18.0676
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2sMf908GL15upIgWgLRXba"
+            ],
+            [
+              "0NvkIxL9543gm1Ybt40df$"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40df$",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3rtvQHYRnBjeQdh29X5b0K",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            66.8106,
+            16.0456
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "0NvkIxL9543gm1Ybt40df$"
+            ],
+            [
+              "2sMf908GL15upIgWgLRXba"
+            ]
+          ],
+          "adjacent_space_guid": "0NvkIxL9543gm1Ybt40df$",
+          "status": "inferred"
+        }
+      ],
+      "rooms": [
+        {
+          "room_guid": "0NvkIxL9543gm1Ybt40a8Z",
+          "room": "Flexible Office Plan 1L",
+          "status": "Modeled chair estimates",
+          "people_min": 80,
+          "people_max": 80,
+          "detail": "80 people estimated from 80 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "0NvkIxL9543gm1Ybt40df$",
+          "room": "Materials Library",
+          "status": "Modeled chair estimates",
+          "people_min": 12,
+          "people_max": 12,
+          "detail": "12 people estimated from 12 modeled chairs",
+          "appears_in_multiple_corridors": false
+        }
+      ],
+      "known_room_load_people": [
+        92,
+        92
+      ],
+      "rooms_missing_occupancy_guids": []
+    },
+    "2$GF51JU14LxjeU0wa4Oe4": {
+      "corridor_guid": "2$GF51JU14LxjeU0wa4Oe4",
+      "corridor": "Corridor 2L",
+      "storey": "02. 2L",
+      "room_assignment": "inferred_direct_rooms",
+      "assigned_room_guids": [
+        "04YpYjqS1CPRhK4eLpwgCf",
+        "1zLYrwYVH8Leo3E36ko6XX",
+        "2$GF51JU14LxjeU0wa4O$f",
+        "2$GF51JU14LxjeU0wa4O$i",
+        "2$GF51JU14LxjeU0wa4O$p",
+        "2$GF51JU14LxjeU0wa4O$r",
+        "2$GF51JU14LxjeU0wa4O$s",
+        "2$GF51JU14LxjeU0wa4O_0",
+        "2$GF51JU14LxjeU0wa4O_7",
+        "2$GF51JU14LxjeU0wa4O_9",
+        "2$GF51JU14LxjeU0wa4O_A",
+        "2$GF51JU14LxjeU0wa4O_C",
+        "2$GF51JU14LxjeU0wa4POw",
+        "3c1SDiRujBJBN6onK0HXgF",
+        "3c_Afxcsv2CQ1FWP7uL8JW",
+        "3c_Afxcsv2CQ1FWP7uL8Jj",
+        "3c_Afxcsv2CQ1FWP7uL8yP",
+        "3c_Afxcsv2CQ1FWP7uL8zY"
+      ],
+      "door_links": [
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKq5_",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            28.5024,
+            -3.4151
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "3c_Afxcsv2CQ1FWP7uL8JW"
+            ]
+          ],
+          "adjacent_space_guid": "3c_Afxcsv2CQ1FWP7uL8JW",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqMH",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            48.0809,
+            -8.0465
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4O$r"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O$r",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqMN",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            51.6407,
+            -9.1349
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4O$s"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O$s",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqMR",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            44.5517,
+            -6.9675
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "3c_Afxcsv2CQ1FWP7uL8yP"
+            ]
+          ],
+          "adjacent_space_guid": "3c_Afxcsv2CQ1FWP7uL8yP",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqMZ",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            58.7604,
+            -11.3116
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4O$i"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O$i",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqMj",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            55.2006,
+            -10.2232
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4O$p"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O$p",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqMv",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            62.2022,
+            -12.3638
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4O$f"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O$f",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqQ4",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            20.3572,
+            -0.9248
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "3c_Afxcsv2CQ1FWP7uL8JW"
+            ]
+          ],
+          "adjacent_space_guid": "3c_Afxcsv2CQ1FWP7uL8JW",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0A0sV_90T2Nud2a14jKqQM",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            11.1764,
+            1.882
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "3c_Afxcsv2CQ1FWP7uL8Jj"
+            ]
+          ],
+          "adjacent_space_guid": "3c_Afxcsv2CQ1FWP7uL8Jj",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0BUErcgZn3kwjTxulrkLuP",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            47.8451,
+            -4.6019
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "3c_Afxcsv2CQ1FWP7uL8zY"
+            ]
+          ],
+          "adjacent_space_guid": "3c_Afxcsv2CQ1FWP7uL8zY",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0BUErcgZn3kwjTxulrkLv6",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            43.4461,
+            -3.257
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "3c_Afxcsv2CQ1FWP7uL8zY"
+            ]
+          ],
+          "adjacent_space_guid": "3c_Afxcsv2CQ1FWP7uL8zY",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0EotB3YdD0ruj03x6SftTw",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            20.2734,
+            3.7021
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1zLYrwYVH8Leo3E36ko6XX"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ]
+          ],
+          "adjacent_space_guid": "1zLYrwYVH8Leo3E36ko6XX",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0RkfFOj8H2fRrP9cIPTk2h",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            9.6893,
+            7.0635
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4POw"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4POw",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "0RkfFOj8H2fRrP9cIPTkPJ",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            12.5246,
+            16.3344
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4POw"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4POw",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "13YJY44jf1puR6K0gCed_5",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            55.3874,
+            -4.4899
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "04YpYjqS1CPRhK4eLpwgCf"
+            ]
+          ],
+          "adjacent_space_guid": "04YpYjqS1CPRhK4eLpwgCf",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "17Kj2P9MDF18OLp$qqXufl",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            25.1413,
+            27.4898
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4O_C"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O_C",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "1ZEFgdw410GxepJCRz5z4K",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            22.1205,
+            3.2629
+          ],
+          "candidate_space_guids_by_side": [
+            [],
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ]
+          ],
+          "adjacent_space_guid": null,
+          "status": "needs_review"
+        },
+        {
+          "door_guid": "1vT305ha94KfZraXxXukAs",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            19.1999,
+            17.4254
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            []
+          ],
+          "adjacent_space_guid": null,
+          "status": "needs_review"
+        },
+        {
+          "door_guid": "3$ypdW87v9axS3v8mKMi8A",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            38.0272,
+            -9.4878
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4O_A"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O_A",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3$ypdW87v9axS3v8mKMiAv",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            38.6043,
+            -7.6002
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4O_9"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O_9",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3$ypdW87v9axS3v8mKMiB7",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            38.7967,
+            -6.971
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "3c1SDiRujBJBN6onK0HXgF"
+            ]
+          ],
+          "adjacent_space_guid": "3c1SDiRujBJBN6onK0HXgF",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3$ypdW87v9axS3v8mKMitP",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            30.7812,
+            -6.2344
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4O_7"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O_7",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3$ypdW87v9axS3v8mKMitR",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            30.5608,
+            -6.9551
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "2$GF51JU14LxjeU0wa4O_0"
+            ],
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ]
+          ],
+          "adjacent_space_guid": "2$GF51JU14LxjeU0wa4O_0",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3S$S89DOT8CuIB9lnIh8G2",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            24.4424,
+            14.2776
+          ],
+          "candidate_space_guids_by_side": [
+            [],
+            [
+              "2$GF51JU14LxjeU0wa4Oe4"
+            ]
+          ],
+          "adjacent_space_guid": null,
+          "status": "needs_review"
+        }
+      ],
+      "rooms": [
+        {
+          "room_guid": "1zLYrwYVH8Leo3E36ko6XX",
+          "room": "Exit Stair B 2L",
+          "status": "Circulation, shafts, and reference areas",
+          "detail": "Circulation or shaft space. No separate room load assigned.",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3c_Afxcsv2CQ1FWP7uL8Jj",
+          "room": "Meeting Room (16) B",
+          "status": "Modeled chair estimates",
+          "people_min": 16,
+          "people_max": 16,
+          "detail": "16 people estimated from 16 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3c_Afxcsv2CQ1FWP7uL8JW",
+          "room": "Meeting Room (16) C",
+          "status": "Modeled chair estimates",
+          "people_min": 16,
+          "people_max": 16,
+          "detail": "16 people estimated from 16 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3c_Afxcsv2CQ1FWP7uL8zY",
+          "room": "Meeting Room (25)",
+          "status": "Modeled chair estimates",
+          "people_min": 24,
+          "people_max": 24,
+          "detail": "24 people estimated from 24 modeled chairs | Verify seating. The room label says 25.",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3c_Afxcsv2CQ1FWP7uL8yP",
+          "room": "Meeting Room (6) A",
+          "status": "Modeled chair estimates",
+          "people_min": 6,
+          "people_max": 6,
+          "detail": "6 people estimated from 6 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O$r",
+          "room": "Meeting Room (6) B",
+          "status": "Modeled chair estimates",
+          "people_min": 6,
+          "people_max": 6,
+          "detail": "6 people estimated from 6 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O$s",
+          "room": "Meeting Room (6) C",
+          "status": "Modeled chair estimates",
+          "people_min": 6,
+          "people_max": 6,
+          "detail": "6 people estimated from 6 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O$p",
+          "room": "Meeting Room (6) D",
+          "status": "Modeled chair estimates",
+          "people_min": 6,
+          "people_max": 6,
+          "detail": "6 people estimated from 6 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O$i",
+          "room": "Meeting Room (6) E",
+          "status": "Modeled chair estimates",
+          "people_min": 6,
+          "people_max": 6,
+          "detail": "6 people estimated from 6 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O$f",
+          "room": "Meeting Room (6) F",
+          "status": "Modeled chair estimates",
+          "people_min": 6,
+          "people_max": 6,
+          "detail": "6 people estimated from 6 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O_C",
+          "room": "Open Office Plan",
+          "status": "Modeled chair estimates",
+          "people_min": 148,
+          "people_max": 148,
+          "detail": "148 people estimated from 148 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "04YpYjqS1CPRhK4eLpwgCf",
+          "room": "Printing Room 2L",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O_7",
+          "room": "SPO-Booth A",
+          "status": "Modeled chair estimates",
+          "people_min": 2,
+          "people_max": 2,
+          "detail": "2 people estimated from 2 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O_0",
+          "room": "SPO-Booth B",
+          "status": "Modeled chair estimates",
+          "people_min": 2,
+          "people_max": 2,
+          "detail": "2 people estimated from 2 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3c1SDiRujBJBN6onK0HXgF",
+          "room": "SPO-Booth C",
+          "status": "Modeled chair estimates",
+          "people_min": 2,
+          "people_max": 2,
+          "detail": "2 people estimated from 2 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O_9",
+          "room": "SPO-Booth D",
+          "status": "Modeled chair estimates",
+          "people_min": 2,
+          "people_max": 2,
+          "detail": "2 people estimated from 2 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4O_A",
+          "room": "SPO-Booth E",
+          "status": "Modeled chair estimates",
+          "people_min": 2,
+          "people_max": 2,
+          "detail": "2 people estimated from 2 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "2$GF51JU14LxjeU0wa4POw",
+          "room": "Unisex Toilet 2L",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        }
+      ],
+      "known_room_load_people": [
+        250,
+        250
+      ],
+      "rooms_missing_occupancy_guids": [
+        "04YpYjqS1CPRhK4eLpwgCf",
+        "2$GF51JU14LxjeU0wa4POw"
+      ]
+    },
+    "1D_5hq_JL72QvF60sWct_X": {
+      "corridor_guid": "1D_5hq_JL72QvF60sWct_X",
+      "corridor": "Corridor 3L",
+      "storey": "03. 3L",
+      "room_assignment": "inferred_direct_rooms",
+      "assigned_room_guids": [
+        "24qkpBmwj9fxivuoEuBAag",
+        "24qkpBmwj9fxivuoEuBAwl",
+        "24qkpBmwj9fxivuoEuBAyn",
+        "24qkpBmwj9fxivuoEuBAyq",
+        "24qkpBmwj9fxivuoEuBAzB",
+        "3c1SDiRujBJBN6onK0HX0d",
+        "3c1SDiRujBJBN6onK0HX1R"
+      ],
+      "door_links": [
+        {
+          "door_guid": "19jN_trjv1bOyIq9bKgGRZ",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            69.915,
+            15.0124
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "3c1SDiRujBJBN6onK0HX0d"
+            ],
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ]
+          ],
+          "adjacent_space_guid": "3c1SDiRujBJBN6onK0HX0d",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "1E1mEKq6b25vgBHb8hffX2",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            16.9566,
+            28.3943
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "24qkpBmwj9fxivuoEuBAzB"
+            ],
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ]
+          ],
+          "adjacent_space_guid": "24qkpBmwj9fxivuoEuBAzB",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2YTJCN4a1C3BElpgVhRSWj",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            65.8624,
+            12.9443
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ],
+            [
+              "24qkpBmwj9fxivuoEuBAwl"
+            ]
+          ],
+          "adjacent_space_guid": "24qkpBmwj9fxivuoEuBAwl",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2YTJCN4a1C3BElpgVhRSWn",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            62.8023,
+            13.8799
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ],
+            [
+              "24qkpBmwj9fxivuoEuBAwl"
+            ]
+          ],
+          "adjacent_space_guid": "24qkpBmwj9fxivuoEuBAwl",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2YTJCN4a1C3BElpgVhRSXP",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            68.8288,
+            12.0374
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "24qkpBmwj9fxivuoEuBAwl"
+            ],
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ]
+          ],
+          "adjacent_space_guid": "24qkpBmwj9fxivuoEuBAwl",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "2jT0FX4ILFWAui2s2m1UNg",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            63.7944,
+            16.8836
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "3c1SDiRujBJBN6onK0HX1R"
+            ],
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ]
+          ],
+          "adjacent_space_guid": "3c1SDiRujBJBN6onK0HX1R",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3pRMkPVWT9R8USi6XDVvx3",
+          "geometry_source": "opening_geometry",
+          "center_xy_m": [
+            10.786,
+            30.226
+          ],
+          "candidate_space_guids_by_side": [
+            [],
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ]
+          ],
+          "adjacent_space_guid": null,
+          "status": "needs_review"
+        },
+        {
+          "door_guid": "3v7rCWZgL11uqZKqElsQKc",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            10.8982,
+            33.3505
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ],
+            [
+              "24qkpBmwj9fxivuoEuBAag"
+            ]
+          ],
+          "adjacent_space_guid": "24qkpBmwj9fxivuoEuBAag",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3v7rCWZgL11uqZKqElsQKk",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            14.7911,
+            32.1603
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "24qkpBmwj9fxivuoEuBAyq"
+            ],
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ]
+          ],
+          "adjacent_space_guid": "24qkpBmwj9fxivuoEuBAyq",
+          "status": "inferred"
+        },
+        {
+          "door_guid": "3v7rCWZgL11uqZKqElsQKs",
+          "geometry_source": "door_geometry",
+          "center_xy_m": [
+            18.8257,
+            30.9268
+          ],
+          "candidate_space_guids_by_side": [
+            [
+              "1D_5hq_JL72QvF60sWct_X"
+            ],
+            [
+              "24qkpBmwj9fxivuoEuBAyn"
+            ]
+          ],
+          "adjacent_space_guid": "24qkpBmwj9fxivuoEuBAyn",
+          "status": "inferred"
+        }
+      ],
+      "rooms": [
+        {
+          "room_guid": "24qkpBmwj9fxivuoEuBAag",
+          "room": "Collaborative Project Room A",
+          "status": "Modeled chair estimates",
+          "people_min": 12,
+          "people_max": 12,
+          "detail": "12 people estimated from 12 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "24qkpBmwj9fxivuoEuBAyq",
+          "room": "Collaborative Project Room B",
+          "status": "Modeled chair estimates",
+          "people_min": 12,
+          "people_max": 12,
+          "detail": "12 people estimated from 12 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "24qkpBmwj9fxivuoEuBAyn",
+          "room": "Collaborative Project Room C",
+          "status": "Modeled chair estimates",
+          "people_min": 12,
+          "people_max": 12,
+          "detail": "12 people estimated from 12 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "24qkpBmwj9fxivuoEuBAzB",
+          "room": "Dinning Area 3L",
+          "status": "Modeled chair estimates",
+          "people_min": 20,
+          "people_max": 20,
+          "detail": "20 people estimated from 20 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3c1SDiRujBJBN6onK0HX1R",
+          "room": "Meeting Room (16) D",
+          "status": "Modeled chair estimates",
+          "people_min": 16,
+          "people_max": 16,
+          "detail": "16 people estimated from 16 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "3c1SDiRujBJBN6onK0HX0d",
+          "room": "Meeting Room (16) E",
+          "status": "Modeled chair estimates",
+          "people_min": 16,
+          "people_max": 16,
+          "detail": "16 people estimated from 16 modeled chairs",
+          "appears_in_multiple_corridors": false
+        },
+        {
+          "room_guid": "24qkpBmwj9fxivuoEuBAwl",
+          "room": "Office Lounge 3L",
+          "status": "Needs review",
+          "detail": "No modeled chairs and no applicable BR18 use selected",
+          "appears_in_multiple_corridors": false
+        }
+      ],
+      "known_room_load_people": [
+        88,
+        88
+      ],
+      "rooms_missing_occupancy_guids": [
+        "24qkpBmwj9fxivuoEuBAwl"
+      ]
+    }
+  }
+}

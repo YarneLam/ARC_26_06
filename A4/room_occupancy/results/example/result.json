@@ -1,0 +1,755 @@
+{
+  "model": {
+    "ifc_header_name": "26-08-D-Arch.ifc",
+    "ifc_export_timestamp": "2026-06-23T07:43:47+01:00",
+    "schema": "IFC4X3_ADD2"
+  },
+  "rooms": {
+    "2UPeBmqvzCieFV_ZDz4Vq4": {
+      "room_guid": "2UPeBmqvzCieFV_ZDz4Vq4",
+      "room": "AV Control & AHU Room",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0yQfQ8bmr0lQ2VMsRQq2N4": {
+      "room_guid": "0yQfQ8bmr0lQ2VMsRQq2N4",
+      "room": "Atrium",
+      "status": "Modeled chair estimates",
+      "people_min": 56,
+      "people_max": 56,
+      "detail": "56 people estimated from 56 modeled chairs"
+    },
+    "0NvkIxL9543gm1Ybt40deU": {
+      "room_guid": "0NvkIxL9543gm1Ybt40deU",
+      "room": "Auditorium",
+      "status": "BR18 floor-area estimates",
+      "people_min": 232,
+      "people_max": 232,
+      "net_floor_area_m2": 231.189159,
+      "br18_use": "seated_assembly",
+      "density_people_per_m2": [
+        1.0,
+        1.0
+      ],
+      "detail": "232 people estimated from 231.19 m² at 1.0 people/m² [BR18: Assembly or dining area arranged with chairs, use inferred from room name]"
+    },
+    "1DKenftEz3JPcXoCnCH_8p": {
+      "room_guid": "1DKenftEz3JPcXoCnCH_8p",
+      "room": "Bar Counter GF",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0am1CD5rzDZAn_Qt0mKGgZ": {
+      "room_guid": "0am1CD5rzDZAn_Qt0mKGgZ",
+      "room": "Bar Counter TF",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "3GK9N6qC1Bvg8LhM0OVEoN": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVEoN",
+      "room": "Bicyle Hub",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "1dpHVmIRL3QA_ImV6qjNOk": {
+      "room_guid": "1dpHVmIRL3QA_ImV6qjNOk",
+      "room": "Bike Parking",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2$GF51JU14LxjeU0wa4OY8": {
+      "room_guid": "2$GF51JU14LxjeU0wa4OY8",
+      "room": "Cafetaria",
+      "status": "Modeled chair estimates",
+      "people_min": 20,
+      "people_max": 20,
+      "detail": "20 people estimated from 20 modeled chairs"
+    },
+    "2m84a8xaTFev2JpBGgA_OW": {
+      "room_guid": "2m84a8xaTFev2JpBGgA_OW",
+      "room": "Coffee Corner",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "24qkpBmwj9fxivuoEuBAag": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAag",
+      "room": "Collaborative Project Room A",
+      "status": "Modeled chair estimates",
+      "people_min": 12,
+      "people_max": 12,
+      "detail": "12 people estimated from 12 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAyq": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAyq",
+      "room": "Collaborative Project Room B",
+      "status": "Modeled chair estimates",
+      "people_min": 12,
+      "people_max": 12,
+      "detail": "12 people estimated from 12 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAyn": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAyn",
+      "room": "Collaborative Project Room C",
+      "status": "Modeled chair estimates",
+      "people_min": 12,
+      "people_max": 12,
+      "detail": "12 people estimated from 12 modeled chairs"
+    },
+    "2sMf908GL15upIgWgLRXba": {
+      "room_guid": "2sMf908GL15upIgWgLRXba",
+      "room": "Corridor 1L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2$GF51JU14LxjeU0wa4Oe4": {
+      "room_guid": "2$GF51JU14LxjeU0wa4Oe4",
+      "room": "Corridor 2L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1D_5hq_JL72QvF60sWct_X": {
+      "room_guid": "1D_5hq_JL72QvF60sWct_X",
+      "room": "Corridor 3L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1d$zyiFwTD18ecY2Wb_gr1": {
+      "room_guid": "1d$zyiFwTD18ecY2Wb_gr1",
+      "room": "Corridor GF",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2gQspUOXjAEPQpT1Lh_Lxb": {
+      "room_guid": "2gQspUOXjAEPQpT1Lh_Lxb",
+      "room": "Dinning Area 1L",
+      "status": "Modeled chair estimates",
+      "people_min": 24,
+      "people_max": 24,
+      "detail": "24 people estimated from 24 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAzB": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAzB",
+      "room": "Dinning Area 3L",
+      "status": "Modeled chair estimates",
+      "people_min": 20,
+      "people_max": 20,
+      "detail": "20 people estimated from 20 modeled chairs"
+    },
+    "1VoQiKBEPF0PHeSuQomZHo": {
+      "room_guid": "1VoQiKBEPF0PHeSuQomZHo",
+      "room": "Exit Stair A 1L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1VoQiKBEPF0PHeSuQomZT4": {
+      "room_guid": "1VoQiKBEPF0PHeSuQomZT4",
+      "room": "Exit Stair A 2L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "0ZPD_0JJz9o8HQO6XwlUsh": {
+      "room_guid": "0ZPD_0JJz9o8HQO6XwlUsh",
+      "room": "Exit Stair A 3L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1VoQiKBEPF0PHeSuQomivt": {
+      "room_guid": "1VoQiKBEPF0PHeSuQomivt",
+      "room": "Exit Stair A 4L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2dLmf4DjH8xAdk2EDeTSiN": {
+      "room_guid": "2dLmf4DjH8xAdk2EDeTSiN",
+      "room": "Exit Stair A GF",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1zLYrwYVH8Leo3E36ko6WA": {
+      "room_guid": "1zLYrwYVH8Leo3E36ko6WA",
+      "room": "Exit Stair B 1L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1zLYrwYVH8Leo3E36ko6XX": {
+      "room_guid": "1zLYrwYVH8Leo3E36ko6XX",
+      "room": "Exit Stair B 2L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "0ZPD_0JJz9o8HQO6XwlUsi": {
+      "room_guid": "0ZPD_0JJz9o8HQO6XwlUsi",
+      "room": "Exit Stair B 3L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "0xqmlVsxvERPYz36u5g8zd": {
+      "room_guid": "0xqmlVsxvERPYz36u5g8zd",
+      "room": "Exit Stair B GF",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "3OYNytrmn7Uu_s2GfjP6U7": {
+      "room_guid": "3OYNytrmn7Uu_s2GfjP6U7",
+      "room": "Exit Stair C 1L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "3OYNytrmn7Uu_s2GfjP62c": {
+      "room_guid": "3OYNytrmn7Uu_s2GfjP62c",
+      "room": "Exit Stair C 2L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2_omXBUanCHO3QjKlC0oNR": {
+      "room_guid": "2_omXBUanCHO3QjKlC0oNR",
+      "room": "Exit Stair C 3L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2xOcBI2EfAXfzoA8jmsG76": {
+      "room_guid": "2xOcBI2EfAXfzoA8jmsG76",
+      "room": "Exit Stair C 4L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "3E2ywdpnT4JAZl5oe7c81Y": {
+      "room_guid": "3E2ywdpnT4JAZl5oe7c81Y",
+      "room": "Exit Stair C GF",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1usfO1tMj81gDFW$32Snh2": {
+      "room_guid": "1usfO1tMj81gDFW$32Snh2",
+      "room": "Exit Stairs A 4L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "1usfO1tMj81gDFW$32Snh1": {
+      "room_guid": "1usfO1tMj81gDFW$32Snh1",
+      "room": "Exit Stairs C 4L",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "3GK9N6qC1Bvg8LhM0OVFBc": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVFBc",
+      "room": "FCC",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "1DKenftEz3JPcXoCnCH_8v": {
+      "room_guid": "1DKenftEz3JPcXoCnCH_8v",
+      "room": "Fab Lab Storage",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "1DKenftEz3JPcXoCnCH_8w": {
+      "room_guid": "1DKenftEz3JPcXoCnCH_8w",
+      "room": "Fabrication Laboratory (Fab Lab)",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0NvkIxL9543gm1Ybt40a8Z": {
+      "room_guid": "0NvkIxL9543gm1Ybt40a8Z",
+      "room": "Flexible Office Plan 1L",
+      "status": "Modeled chair estimates",
+      "people_min": 80,
+      "people_max": 80,
+      "detail": "80 people estimated from 80 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4OYF": {
+      "room_guid": "2$GF51JU14LxjeU0wa4OYF",
+      "room": "Flexible Office Plan 2L",
+      "status": "Modeled chair estimates",
+      "people_min": 36,
+      "people_max": 36,
+      "detail": "36 people estimated from 36 modeled chairs"
+    },
+    "1wdRH78Q51Cu3IuSufbPiY": {
+      "room_guid": "1wdRH78Q51Cu3IuSufbPiY",
+      "room": "Food Counter A",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "1wdRH78Q51Cu3IuSufbP_b": {
+      "room_guid": "1wdRH78Q51Cu3IuSufbP_b",
+      "room": "Food Counter B",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "1wdRH78Q51Cu3IuSufbP_c": {
+      "room_guid": "1wdRH78Q51Cu3IuSufbP_c",
+      "room": "Food Counter C",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "24qkpBmwj9fxivuoEuBAq0": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAq0",
+      "room": "Green House",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2_omXBUanCHO3QjKlC0oLL": {
+      "room_guid": "2_omXBUanCHO3QjKlC0oLL",
+      "room": "Janitor 1L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0RkfFOj8H2fRrP9cIPTjcp": {
+      "room_guid": "0RkfFOj8H2fRrP9cIPTjcp",
+      "room": "Janitor 2L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0RkfFOj8H2fRrP9cIPTkRp": {
+      "room_guid": "0RkfFOj8H2fRrP9cIPTkRp",
+      "room": "Janitor 3L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "3BLLszu913jfo9Veb1EZZG": {
+      "room_guid": "3BLLszu913jfo9Veb1EZZG",
+      "room": "Janitor GF",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2gQspUOXjAEPQpT1Lh_Lxu": {
+      "room_guid": "2gQspUOXjAEPQpT1Lh_Lxu",
+      "room": "Kitchen",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2m84a8xaTFev2JpBGgA_Oc": {
+      "room_guid": "2m84a8xaTFev2JpBGgA_Oc",
+      "room": "Lift",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2lM_HVAijArh7S4YEVcrkl": {
+      "room_guid": "2lM_HVAijArh7S4YEVcrkl",
+      "room": "Lobby Lift 1L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2$GF51JU14LxjeU0wa4Ofy": {
+      "room_guid": "2$GF51JU14LxjeU0wa4Ofy",
+      "room": "Lobby Lift 2L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "24qkpBmwj9fxivuoEuBArh": {
+      "room_guid": "24qkpBmwj9fxivuoEuBArh",
+      "room": "Lobby Lift 3L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "3GK9N6qC1Bvg8LhM0OVEiV": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVEiV",
+      "room": "Lobby Lift GF",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "3GK9N6qC1Bvg8LhM0OVEj5": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVEj5",
+      "room": "Locker Area",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0NvkIxL9543gm1Ybt40dj9": {
+      "room_guid": "0NvkIxL9543gm1Ybt40dj9",
+      "room": "Main Entrance Foyer",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "3GK9N6qC1Bvg8LhM0OVFBz": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVFBz",
+      "room": "Main Entrance Terrace",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2_OFbpSRPBtPUpmMhSdqma": {
+      "room_guid": "2_OFbpSRPBtPUpmMhSdqma",
+      "room": "Main Lobby",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0NvkIxL9543gm1Ybt40df$": {
+      "room_guid": "0NvkIxL9543gm1Ybt40df$",
+      "room": "Materials Library",
+      "status": "Modeled chair estimates",
+      "people_min": 12,
+      "people_max": 12,
+      "detail": "12 people estimated from 12 modeled chairs"
+    },
+    "3c_Afxcsv2CQ1FWP7uL8Jg": {
+      "room_guid": "3c_Afxcsv2CQ1FWP7uL8Jg",
+      "room": "Meeting Room (16) A",
+      "status": "Modeled chair estimates",
+      "people_min": 16,
+      "people_max": 16,
+      "detail": "16 people estimated from 16 modeled chairs"
+    },
+    "3c_Afxcsv2CQ1FWP7uL8Jj": {
+      "room_guid": "3c_Afxcsv2CQ1FWP7uL8Jj",
+      "room": "Meeting Room (16) B",
+      "status": "Modeled chair estimates",
+      "people_min": 16,
+      "people_max": 16,
+      "detail": "16 people estimated from 16 modeled chairs"
+    },
+    "3c_Afxcsv2CQ1FWP7uL8JW": {
+      "room_guid": "3c_Afxcsv2CQ1FWP7uL8JW",
+      "room": "Meeting Room (16) C",
+      "status": "Modeled chair estimates",
+      "people_min": 16,
+      "people_max": 16,
+      "detail": "16 people estimated from 16 modeled chairs"
+    },
+    "3c1SDiRujBJBN6onK0HX1R": {
+      "room_guid": "3c1SDiRujBJBN6onK0HX1R",
+      "room": "Meeting Room (16) D",
+      "status": "Modeled chair estimates",
+      "people_min": 16,
+      "people_max": 16,
+      "detail": "16 people estimated from 16 modeled chairs"
+    },
+    "3c1SDiRujBJBN6onK0HX0d": {
+      "room_guid": "3c1SDiRujBJBN6onK0HX0d",
+      "room": "Meeting Room (16) E",
+      "status": "Modeled chair estimates",
+      "people_min": 16,
+      "people_max": 16,
+      "detail": "16 people estimated from 16 modeled chairs"
+    },
+    "3c_Afxcsv2CQ1FWP7uL8zY": {
+      "room_guid": "3c_Afxcsv2CQ1FWP7uL8zY",
+      "room": "Meeting Room (25)",
+      "status": "Modeled chair estimates",
+      "people_min": 24,
+      "people_max": 24,
+      "detail": "24 people estimated from 24 modeled chairs | Verify seating. The room label says 25."
+    },
+    "3c_Afxcsv2CQ1FWP7uL8yP": {
+      "room_guid": "3c_Afxcsv2CQ1FWP7uL8yP",
+      "room": "Meeting Room (6) A",
+      "status": "Modeled chair estimates",
+      "people_min": 6,
+      "people_max": 6,
+      "detail": "6 people estimated from 6 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O$r": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O$r",
+      "room": "Meeting Room (6) B",
+      "status": "Modeled chair estimates",
+      "people_min": 6,
+      "people_max": 6,
+      "detail": "6 people estimated from 6 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O$s": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O$s",
+      "room": "Meeting Room (6) C",
+      "status": "Modeled chair estimates",
+      "people_min": 6,
+      "people_max": 6,
+      "detail": "6 people estimated from 6 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O$p": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O$p",
+      "room": "Meeting Room (6) D",
+      "status": "Modeled chair estimates",
+      "people_min": 6,
+      "people_max": 6,
+      "detail": "6 people estimated from 6 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O$i": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O$i",
+      "room": "Meeting Room (6) E",
+      "status": "Modeled chair estimates",
+      "people_min": 6,
+      "people_max": 6,
+      "detail": "6 people estimated from 6 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O$f": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O$f",
+      "room": "Meeting Room (6) F",
+      "status": "Modeled chair estimates",
+      "people_min": 6,
+      "people_max": 6,
+      "detail": "6 people estimated from 6 modeled chairs"
+    },
+    "3GK9N6qC1Bvg8LhM0OVEiO": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVEiO",
+      "room": "Multipurpose Space",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2rVaTwC2X9iwiXglPsefFQ": {
+      "room_guid": "2rVaTwC2X9iwiXglPsefFQ",
+      "room": "Office Lounge 2L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "24qkpBmwj9fxivuoEuBAwl": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAwl",
+      "room": "Office Lounge 3L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2$GF51JU14LxjeU0wa4O_C": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O_C",
+      "room": "Open Office Plan",
+      "status": "Modeled chair estimates",
+      "people_min": 148,
+      "people_max": 148,
+      "detail": "148 people estimated from 148 modeled chairs"
+    },
+    "2xOcBI2EfAXfzoA8jmsG5P": {
+      "room_guid": "2xOcBI2EfAXfzoA8jmsG5P",
+      "room": "Photovoltaic Area",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "04YpYjqS1CPRhK4eLpwgCf": {
+      "room_guid": "04YpYjqS1CPRhK4eLpwgCf",
+      "room": "Printing Room 2L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "24qkpBmwj9fxivuoEuBAqB": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAqB",
+      "room": "Printing Room 3L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2QRMl4crbABgNEVFf1k1dl": {
+      "room_guid": "2QRMl4crbABgNEVFf1k1dl",
+      "room": "Public Roof Garden 3L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2xOcBI2EfAXfzoA8jmsGE9": {
+      "room_guid": "2xOcBI2EfAXfzoA8jmsGE9",
+      "room": "Public Roof Top 4L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "3GK9N6qC1Bvg8LhM0OVFDQ": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVFDQ",
+      "room": "Receptionist Area",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2rVaTwC2X9iwiXglPsekzF": {
+      "room_guid": "2rVaTwC2X9iwiXglPsekzF",
+      "room": "Roof Garden Foyer A",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0am1CD5rzDZAn_Qt0mKGgk": {
+      "room_guid": "0am1CD5rzDZAn_Qt0mKGgk",
+      "room": "Roof Garden Foyer B",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2$GF51JU14LxjeU0wa4O_7": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O_7",
+      "room": "SPO-Booth A",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O_0": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O_0",
+      "room": "SPO-Booth B",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "3c1SDiRujBJBN6onK0HXgF": {
+      "room_guid": "3c1SDiRujBJBN6onK0HXgF",
+      "room": "SPO-Booth C",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O_9": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O_9",
+      "room": "SPO-Booth D",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "2$GF51JU14LxjeU0wa4O_A": {
+      "room_guid": "2$GF51JU14LxjeU0wa4O_A",
+      "room": "SPO-Booth E",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAzS": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAzS",
+      "room": "SPO-Booth F",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAzP": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAzP",
+      "room": "SPO-Booth G",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAzQ": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAzQ",
+      "room": "SPO-Booth H",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAz7": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAz7",
+      "room": "SPO-Booth I",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAz0": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAz0",
+      "room": "SPO-Booth J",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "24qkpBmwj9fxivuoEuBAzD": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAzD",
+      "room": "SPO-Booth K",
+      "status": "Modeled chair estimates",
+      "people_min": 2,
+      "people_max": 2,
+      "detail": "2 people estimated from 2 modeled chairs"
+    },
+    "0ty7PGjbb1A8lQ_gCIhoo$": {
+      "room_guid": "0ty7PGjbb1A8lQ_gCIhoo$",
+      "room": "Secondary Entrace Terrace",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "1StajrNw5DpPmIY9iBFf6v": {
+      "room_guid": "1StajrNw5DpPmIY9iBFf6v",
+      "room": "Secondary Entrance Foyer",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0ty7PGjbb1A8lQ_gCIhou7": {
+      "room_guid": "0ty7PGjbb1A8lQ_gCIhou7",
+      "room": "Secondary Lobby",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2UPeBmqvzCieFV_ZDz4VqF": {
+      "room_guid": "2UPeBmqvzCieFV_ZDz4VqF",
+      "room": "Security Monitoring & Access Control",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "0xqmlVsxvERPYz36u5g8zV": {
+      "room_guid": "0xqmlVsxvERPYz36u5g8zV",
+      "room": "Shaft A",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2PYQxhGYH7LgLdgZ0eSFE$": {
+      "room_guid": "2PYQxhGYH7LgLdgZ0eSFE$",
+      "room": "Shaft B",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "3E2ywdpnT4JAZl5oe7c8Db": {
+      "room_guid": "3E2ywdpnT4JAZl5oe7c8Db",
+      "room": "Shaft C",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "2_OFbpSRPBtPUpmMhSdqnk": {
+      "room_guid": "2_OFbpSRPBtPUpmMhSdqnk",
+      "room": "Shaft D",
+      "status": "Circulation, shafts, and reference areas",
+      "detail": "Circulation or shaft space. No separate room load assigned."
+    },
+    "3c1SDiRujBJBN6onK0HXIE": {
+      "room_guid": "3c1SDiRujBJBN6onK0HXIE",
+      "room": "Social Lounge",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "3GK9N6qC1Bvg8LhM0OVEjf": {
+      "room_guid": "3GK9N6qC1Bvg8LhM0OVEjf",
+      "room": "Storage GF",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "1DKenftEz3JPcXoCnCH_8q": {
+      "room_guid": "1DKenftEz3JPcXoCnCH_8q",
+      "room": "Student Area (Entertaiment Zone)",
+      "status": "Modeled chair estimates",
+      "people_min": 16,
+      "people_max": 16,
+      "detail": "16 people estimated from 16 modeled chairs"
+    },
+    "0NvkIxL9543gm1Ybt40die": {
+      "room_guid": "0NvkIxL9543gm1Ybt40die",
+      "room": "Technical & Utility Room",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "24qkpBmwj9fxivuoEuBAzJ": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAzJ",
+      "room": "Traditional Cellular Office Plan",
+      "status": "Modeled chair estimates",
+      "people_min": 40,
+      "people_max": 40,
+      "detail": "40 people estimated from 40 modeled chairs"
+    },
+    "0RkfFOj8H2fRrP9cIPTjZc": {
+      "room_guid": "0RkfFOj8H2fRrP9cIPTjZc",
+      "room": "Unisex Toilet 1L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2$GF51JU14LxjeU0wa4POw": {
+      "room_guid": "2$GF51JU14LxjeU0wa4POw",
+      "room": "Unisex Toilet 2L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "24qkpBmwj9fxivuoEuBAqD": {
+      "room_guid": "24qkpBmwj9fxivuoEuBAqD",
+      "room": "Unisex Toilet 3L",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    },
+    "2m84a8xaTFev2JpBGgA_PV": {
+      "room_guid": "2m84a8xaTFev2JpBGgA_PV",
+      "room": "Unisex Toilet GF",
+      "status": "Needs review",
+      "detail": "No modeled chairs and no applicable BR18 use selected"
+    }
+  },
+  "occupancy_reference": {
+    "title": "BR18, Chapter 5 fire guidance, Annex 4",
+    "version": "1.2 (2021-10-29)",
+    "locator": "Table 2.3.2, page 19",
+    "url": "https://www.bygningsreglementet.dk/media/4kwdmmqe/bilag-4-forsamlingslokaler-butik-mv-ver-12-20211029-a.pdf#page=19"
+  }
+}

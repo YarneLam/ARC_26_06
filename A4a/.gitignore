@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
-data/*.ifc
+*.ifc
+*.ifczip
+*.ifcxml
+*/results/run-*/

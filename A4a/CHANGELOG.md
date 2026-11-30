@@ -1,20 +1,18 @@
 # Changelog
 
-## 2026-11-16
+## 2026-11-30
 
-- Grouped each analysis's source and results in its own top-level folder:
-  `window_count/src/main.py` and `window_count/results/run-.../result.json`.
-  The shared `runall.py` and `settings.py` are now at the template root.
-  Register additional analysis folder names in `ANALYSES`.
-- The optional `--results-dir` override retains its separate output-root layout.
-  Existing results are left untouched.
-  The shared runner opens the IFC once for the registered analyses.
+- Moved the complete corridor tool to A4a and exposed the shared analysis stages through A4.
+- Removed the starter window-count example from A4. The local runner now produces corridor-capacity outputs only.
 
-- Initial starter: count IFC windows using an import-safe callable function.
-- Added a local runner that writes JSON to a new folder on each run.
-- Added `settings.py` for the local model path, keeping setup separate from
-  the analysis. A command-line path can still override it.
-- No automatic publishing, run metadata or engineering assessment.
+## 2026-11-23
 
-Add dated entries for your meaningful changes and explain their effect on the
-receiving team. Routine executions do not need changelog entries.
+- Registered the corridor-capacity analysis in the course template's local runner.
+- Split doorway matching, occupancy, width, and capacity screening into reusable functions.
+- Added JSON output with inferred links, BR18 sources, room loads, and review status.
+- Used Team 08 Corridor 2L for the worked segment example.
+- Added the input IDS.
+- Added a corridor capacity Excel report with the width shortfall in millimetres and an editable what-if occupant load.
+- Made the whole IFC the default corridor-capacity scope. The reports include each identified corridor, storey coverage, connected room estimates, and the widening shortfall in millimetres.
+- Kept the worked Corridor 2L segment available through `--segment`.
+- Updated the IDS for whole-IFC inputs and labeled the Annex 4 width comparison as a screening scenario in the reports.

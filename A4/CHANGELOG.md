@@ -2,6 +2,7 @@
 
 ## 2026-11-30
 
+- Added four callable analysis stages and their JSON examples in A4. The complete tool and the Excel reports use A4a.
 - Removed the starter window-count example from A4. The local runner now produces corridor-capacity outputs only.
 
 ## 2026-11-23

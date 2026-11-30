@@ -1,0 +1,117 @@
+{
+  "model": {
+    "ifc_header_name": "26-08-D-Arch.ifc",
+    "ifc_export_timestamp": "2026-06-23T07:43:47+01:00",
+    "schema": "IFC4X3_ADD2"
+  },
+  "corridors": {
+    "1d$zyiFwTD18ecY2Wb_gr1": {
+      "corridor_guid": "1d$zyiFwTD18ecY2Wb_gr1",
+      "corridor": "Corridor GF",
+      "space_number": "23",
+      "storey_guid": "34wvdGIQXFVhVJTqmuf6ro",
+      "storey": "00. GF",
+      "width": {
+        "method": "opposing_footprint_edges",
+        "minimum_m": 1.2,
+        "components": 1,
+        "measured_components": 1,
+        "cross_sections_sampled": 2808,
+        "max_sample_spacing_m": 0.1,
+        "minimum_opposing_span_m": 0.25,
+        "cross_section_xy_m": [
+          [
+            14.068298581961924,
+            5.655748540394229
+          ],
+          [
+            12.920732874806284,
+            6.0065945860615155
+          ]
+        ],
+        "opposing_span_m": 0.25525
+      }
+    },
+    "2sMf908GL15upIgWgLRXba": {
+      "corridor_guid": "2sMf908GL15upIgWgLRXba",
+      "corridor": "Corridor 1L",
+      "space_number": "48",
+      "storey_guid": "34wvdGIQXFVhVJTqmuf60B",
+      "storey": "01. 1L",
+      "width": {
+        "method": "opposing_footprint_edges",
+        "minimum_m": 3.01,
+        "components": 1,
+        "measured_components": 1,
+        "cross_sections_sampled": 1732,
+        "max_sample_spacing_m": 0.1,
+        "minimum_opposing_span_m": 0.25,
+        "cross_section_xy_m": [
+          [
+            61.90448481332255,
+            17.52671430381735
+          ],
+          [
+            61.024445982107125,
+            14.648236988368698
+          ]
+        ],
+        "opposing_span_m": 6.1705
+      }
+    },
+    "2$GF51JU14LxjeU0wa4Oe4": {
+      "corridor_guid": "2$GF51JU14LxjeU0wa4Oe4",
+      "corridor": "Corridor 2L",
+      "space_number": "75",
+      "storey_guid": "34wvdGIQXFVhVJTqmuf60L",
+      "storey": "02. 2L",
+      "width": {
+        "method": "opposing_footprint_edges",
+        "minimum_m": 2.689,
+        "components": 1,
+        "measured_components": 1,
+        "cross_sections_sampled": 2626,
+        "max_sample_spacing_m": 0.1,
+        "minimum_opposing_span_m": 0.25,
+        "cross_section_xy_m": [
+          [
+            24.592904377109555,
+            15.53869781628043
+          ],
+          [
+            23.80671686311007,
+            12.967194327495697
+          ]
+        ],
+        "opposing_span_m": 15.825
+      }
+    },
+    "1D_5hq_JL72QvF60sWct_X": {
+      "corridor_guid": "1D_5hq_JL72QvF60sWct_X",
+      "corridor": "Corridor 3L",
+      "space_number": "101",
+      "storey_guid": "34wvdGIQXFVhVJTqmuf61w",
+      "storey": "03. 3L",
+      "width": {
+        "method": "opposing_footprint_edges",
+        "minimum_m": 2.65025,
+        "components": 1,
+        "measured_components": 1,
+        "cross_sections_sampled": 1346,
+        "max_sample_spacing_m": 0.1,
+        "minimum_opposing_span_m": 0.25,
+        "cross_section_xy_m": [
+          [
+            58.336879621013885,
+            15.76191790641014
+          ],
+          [
+            59.11173773145546,
+            18.296364585901593
+          ]
+        ],
+        "opposing_span_m": 3.69975
+      }
+    }
+  }
+}

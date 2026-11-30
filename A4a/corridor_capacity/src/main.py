@@ -1,6 +1,6 @@
 """Run the A4 corridor-capacity workflow and return JSON-compatible evidence."""
 
-from settings import (
+from ...settings import (
     BR18_ROOM_USE, CORRIDOR_LABEL, DOCUMENTED_ROOM_LOADS, ROUTE_AXIS_M, VERIFIED_ROUTE_ROOM_GUIDS,
 )
 
@@ -43,22 +43,28 @@ def room_loads(model, spaces, room_guids, densities, room_uses, documented_loads
     return sorted(rooms, key=lambda room: (room["room"], room["room_guid"]))
 
 
-def capacity_screening(width, rooms, assignment_verified, references):
+def summarize_room_loads(rooms):
     known = [room for room in rooms if "people_max" in room]
     unresolved = [room["room_guid"] for room in rooms if "people_max" not in room and room["status"] != NON_ROOM_LOAD]
+    return {
+        "known_room_load_people": [sum(room[key] for room in known) for key in ("people_min", "people_max")] if known else None,
+        "rooms_missing_occupancy_guids": unresolved,
+    }
+
+
+def compare_width(width, demand, assignment_verified, references):
     access_width = float(references["common_access_width"]["minimum_m"])
     annex_rate = float(references["assembly_route_width"]["metres_per_person"])
-    known_range = [sum(room[key] for room in known) for key in ("people_min", "people_max")]
-    required = [round(max(access_width, people * annex_rate), 6) for people in known_range]
+    known_range = demand["known_room_load_people"]
+    required = [round(max(access_width, people * annex_rate), 6) for people in known_range] if known_range else None
     known_comparison = None
-    if known and width is not None:
+    if required is not None and width is not None:
         known_comparison = "at_or_above_reference" if width >= required[1] else "below_upper_reference"
 
     return {
-        "status": "screening_complete" if width is not None and assignment_verified and known and not unresolved else "review_required",
-        "known_room_load_people": known_range if known else None,
-        "rooms_missing_occupancy_guids": unresolved,
-        "required_width_for_known_load_m": required if known else None,
+        "status": "screening_complete" if width is not None and assignment_verified and known_range and not demand["rooms_missing_occupancy_guids"] else "review_required",
+        **demand,
+        "required_width_for_known_load_m": required,
         "known_load_width_comparison": known_comparison,
         "common_access_width_reference_m": access_width,
         "common_access_width_comparison": (
@@ -66,6 +72,10 @@ def capacity_screening(width, rooms, assignment_verified, references):
         ),
         "annex_4_scenario_metres_per_person": annex_rate,
     }
+
+
+def capacity_screening(width, rooms, assignment_verified, references):
+    return compare_width(width, summarize_room_loads(rooms), assignment_verified, references)
 
 
 def analyse(

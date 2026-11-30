@@ -1,61 +1,72 @@
-"""Local runner adapted from timmcginley/node-comply-template."""
+"""Run the four ARCH06 capabilities and write one set of JSON results."""
 
 import argparse
 from datetime import datetime, timezone
 import json
 from pathlib import Path
-import tempfile
+import sys
+from tempfile import TemporaryDirectory
 
-from corridor_capacity.src.building import analyse as analyse_building
-from corridor_capacity.src.excel_report import save_excel
-from corridor_capacity.src.main import analyse as analyse_segment
-from settings import MODEL_PATH
+import ifcopenshell
 
-def save_result(result, results_dir):
-    content = json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False)
-    results_dir = Path(results_dir)
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from A4.corridor_capacity_check.src.main import analyse as check_capacity
+from A4.corridor_occupancy.src.main import analyse as aggregate_occupancy
+from A4.corridor_width.src.main import analyse as measure_widths
+from A4.room_occupancy.src.main import analyse as estimate_occupancy
+from A4a.corridor_capacity.src.building import prepare_building
+from A4a.settings import MODEL_PATH
+
+
+def run_analyses(model):
+    building = prepare_building(model)
+    widths = measure_widths(model, building=building)
+    room_loads = estimate_occupancy(model)
+    corridor_loads = aggregate_occupancy(model, room_loads, building=building)
+    return {
+        "corridor_width": widths,
+        "room_occupancy": room_loads,
+        "corridor_occupancy": corridor_loads,
+        "corridor_capacity_check": check_capacity(widths, corridor_loads),
+    }
+
+
+def save_results(results, results_dir):
     results_dir.mkdir(parents=True, exist_ok=True)
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    run_dir = Path(tempfile.mkdtemp(prefix=f"run-{timestamp}-", dir=results_dir))
-    output = run_dir / "result.json"
-    output.write_text(content + "\n", encoding="utf-8")
-    return output
-
-
-def run_analyses(model, results_dir=None, *, segment=False):
-    destination = (
-        Path(__file__).resolve().parent / "corridor_capacity" / "results"
-        if results_dir is None else Path(results_dir) / "corridor_capacity"
-    )
-    analyse = analyse_segment if segment else analyse_building
-    result = analyse(model)
-    output = save_result(result, destination)
-    print(f"corridor_capacity: Result saved to: {output.resolve()}")
-    workbook = save_excel(result, output.with_name("corridor_capacity.xlsx"))
-    print(f"corridor_capacity: Excel saved to: {workbook.resolve()}")
-    return {"corridor_capacity": output}
+    with TemporaryDirectory(prefix=".a4-", dir=results_dir) as temp:
+        staging = Path(temp)
+        run_name = f"run-{timestamp}-{staging.name.removeprefix('.a4-')}"
+        pending = staging / run_name
+        pending.mkdir()
+        for name, result in results.items():
+            content = json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False)
+            (pending / f"{name}.json").write_text(content + "\n", encoding="utf-8")
+        return pending.rename(results_dir / run_name)
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Run the A4 corridor-capacity analysis on a local IFC.")
-    parser.add_argument("model", nargs="?", type=Path, help="IFC path. Defaults to MODEL_PATH in settings.py.")
-    parser.add_argument("--results-dir", type=Path, help="Optional root folder for analysis outputs.")
-    parser.add_argument("--segment", action="store_true", help="Check only the configured segment instead of the whole IFC.")
+    folder = Path(__file__).resolve().parent
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("model", nargs="?", type=Path, help="Local IFC path. Defaults to A4a/settings.py.")
+    parser.add_argument("--results-dir", type=Path, default=folder / "results", help="Folder for JSON runs.")
     args = parser.parse_args()
-    if args.model is None:
+    model_path = args.model
+    if model_path is None:
         if not MODEL_PATH.strip():
-            parser.error("Set MODEL_PATH in settings.py or pass an IFC path.")
-        args.model = Path(__file__).resolve().parent / MODEL_PATH
-    if not args.model.is_file():
-        parser.error(f"IFC file not found: {args.model}")
-
-    import ifcopenshell
+            parser.error("Set MODEL_PATH in A4a/settings.py or pass a local IFC path.")
+        model_path = folder.parent / "A4a" / MODEL_PATH
+    if not model_path.is_file():
+        parser.error(f"IFC file not found: {model_path}")
 
     try:
-        model = ifcopenshell.open(args.model)
-        run_analyses(model, args.results_dir, segment=args.segment)
+        model = ifcopenshell.open(model_path)
+        result_dir = save_results(run_analyses(model), args.results_dir)
     except (ifcopenshell.Error, OSError, RuntimeError, ValueError) as error:
         parser.exit(1, f"A4 analysis failed: {error}\n")
+    print(f"Four JSON results saved to {result_dir.resolve()}")
 
 
 if __name__ == "__main__":

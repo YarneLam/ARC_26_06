@@ -4,3 +4,5 @@ __pycache__/
 *.ifczip
 *.ifcxml
 */results/run-*/
+results/run-*/
+results/.a4-*/

@@ -4,9 +4,13 @@ import argparse
 from collections import defaultdict
 from pathlib import Path
 import re
+import sys
 from textwrap import fill
 
 import ifcopenshell
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 
 CORRIDOR_TERMS = ("corridor", "korridor", "gang", "gangareal", "fordelingsgang")
@@ -80,7 +84,7 @@ def report_model(model, corridor_terms):
 
 
 def report_occupancy(model, room, room_use):
-    from corridor_capacity.src.occupancy import (
+    from A4a.corridor_capacity.src.occupancy import (
         BR18_ESTIMATE, CHAIR_ESTIMATE, NON_ROOM_LOAD, REVIEW, load_reference, occupancy_summary,
     )
 
@@ -183,8 +187,8 @@ def main():
         return
 
     if args.width_space:
-        from corridor_capacity.src.occupancy import load_reference
-        from corridor_capacity.src.width import report_width
+        from A4a.corridor_capacity.src.occupancy import load_reference
+        from A4a.corridor_capacity.src.width import report_width
 
         try:
             space = model.by_guid(args.width_space)
