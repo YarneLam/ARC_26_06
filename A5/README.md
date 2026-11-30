@@ -20,13 +20,13 @@
 
 ### 1.1 Albert – Individual Reflection
 
-Before this course, most of my BIM and IFC experience came from Advanced Building Design, and I'd barely touched Python. A4 taught me the most, because I got to use a real Python tool on an actual building design problem. Watching it read an IFC model, estimate how many people would be in each room, and flag a corridor for review showed me what programming can do in BIM.
+Coming from Advanced Building Design, I was used to working with BIM and IFC mainly for modelling and viewing buildings. I had barely used Python. During this course, I started to see an IFC model as a source of data I could query to answer design questions.
 
-The hardest part was figuring out what the assignments wanted from us. I often didn't know where to start or what the final submission should look like. I used AI mostly to make sense of the instructions and break them into smaller steps I could actually work through.
+A4 is where that clicked for me. Our tool read an IFC model, estimated room occupancy, and flagged corridors for review. I was surprised when the tool found a section of the ground-floor corridor that measured 1.20 m against our 1.30 m screening reference. A difference of 10 cm gave us a specific place to look at more closely on the plan. That’s the part I want to keep exploring. I’d like to see whether the same approach could help identify narrow door openings along an escape route.
 
-I really liked working with my group. We split up the work and then checked and built on each other's parts. That mattered most in A4, where everything had to come together into one working tool.
+My biggest struggle was understanding what the assignments expected. I often felt lost about where to start or what a finished submission should look like. I mainly used AI to break the briefs down into steps I could work through. For example, it helped me connect the course starter’s reusable functions and JSON outputs to the full corridor tool we had already built. That helped me move forward, and it showed me that I still need to get better at judging what’s enough for a submission.
 
-What I want to take forward is working with data in BIM. I think it's pretty cool that information already sitting in a model can help answer a design question, like which corridor deserves a closer look. A4 made me curious about what else we could answer the same way.
+In our group, we split the work and reviewed each other’s parts. I worked on organising the A4 functions and matching their outputs to the blocks in our node-comply diagram. Working through the occupancy and doorway logic together helped me understand why the room estimates and room-to-corridor connections had to fit together. To estimate how many people would use a corridor, we first had to work out which rooms fed into it
 
 
 
