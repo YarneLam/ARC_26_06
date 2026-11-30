@@ -33,19 +33,19 @@ In our group, we divided the work and reviewed each other’s parts. I worked on
 
 
 ### 1.2 Yarne – Individual Reflection
-Before this course, I had only taken one course in my bachelor where I used Python, so my programming knowledge was limited. I had almost never heard of BIM or IFC. My expectation was to learn how a model can contain information, which types of information are present, and how we can use that information.
+Before this course, I had only taken one course in my bachelor where I used Python, so my programming knowledge was limited. I had almost never heard of BIM or IFC, and I would have placed myself at the level of a modeller. My expectation was to learn how a model can contain information, which types of information are present, and how we can use that information.
 
-During the course, I learned the basics of OpenBIM, IFC and IfcOpenShell. I now understand what they are and what possibilities and limitations they have.
+During the course, I learned the basics of OpenBIM, IFC and IfcOpenShell. I now understand what they are and what possibilities and limitations they have. By the end, I would describe my level as a BIM self-learner. My understanding of Python has also grown, especially in a building-related context, where before my knowledge was fairly general. I can now read, adjust and write code myself, although I still prefer to have some help and enough time. This is also what I still need to work on: writing code more independently.
 
-A4 was the most educational assignment for me. We created a complete tool, and it was satisfying to see it work. The structure of the code behind it was also complex and interesting, so it was very useful to work through it.
+In the beginning, it was difficult to follow the lectures because I had no prior knowledge of BIM. After a while, this became easier. A4 was the most educational assignment for me. We created a complete tool, and it was satisfying to see it work. The structure of the code behind it was also complex and interesting, so it was very useful to work through it. We definitely used AI during the course. Tools that can help with troubleshooting or give a starting point for the code are very handy. However, I always tried to understand the code afterwards, so I was not just copying it.
 
-My understanding of Python has grown, especially in a building-related context. Before, my knowledge was fairly general. Now I can read, adjust and write code myself, although I prefer to have some help and enough time. We definitely used AI during the course. Tools that can help with troubleshooting or give a starting point for the code are very handy. However, I always tried to understand the code afterwards, so I was not just copying it.
+I think the freedom in choosing our own use cases was good, and I would not have preferred fewer options. With enough discipline, this works well. The number of tools in the course was sometimes too much, and it was hard to understand all of them properly. The guidance from the TAs was good and sometimes needed, because there was quite often some confusion.
 
-In the beginning, it was difficult to follow the lectures because I had no prior knowledge of BIM. After a while, this became easier.
+Our group worked well together. We took turns doing the tasks and corrected or added to each other's work. Everyone did their tasks very well, so I would not change much.
 
-Our group worked well together. We took turns doing the tasks and corrected or added to each other's work. This worked well, and everyone did their tasks very well, so I would not change much. We had a lot of freedom in this course, but with enough discipline this works fine. The guidance from the TAs was good, and it was sometimes needed, because there was quite often some confusion.
+Looking ahead, I do not have a specific idea for my thesis yet. I expect it will be related to structures and sustainability, and I think BIM could potentially play a role in that. In my future career, I expect to come across OpenBIM mainly for exchanging data between different parties, because it allows information to be shared without depending on one specific software. I do not know if I will do much coding myself, but I will definitely take the knowledge from this course with me, especially the understanding of building models.
 
-I expect that I will still come across BIM in the future, but I do not know if I will do much coding myself. I will definitely take the knowledge from this course with me, especially the understanding of building models.
+Overall, the journey from A1 to A5 took me from a modeller with almost no knowledge of BIM data, just modelling, to a BIM self-learner who understands how building models hold information and how this information can be used.
 
 
 
