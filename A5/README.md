@@ -20,13 +20,14 @@
 
 ### 1.1 Albert – Individual Reflection
 
-Coming from Advanced Building Design, I was used to working with BIM and IFC mainly for modelling and viewing buildings. I had barely used Python. During this course, I started to see an IFC model as a source of data I could query to answer design questions.
 
-A4 is where that clicked for me. Our tool read an IFC model, estimated room occupancy, and flagged corridors for review. I was surprised when the tool found a section of the ground-floor corridor that measured 1.20 m against our 1.30 m screening reference. A difference of 10 cm gave us a specific place to look at more closely on the plan. That’s the part I want to keep exploring. I’d like to see whether the same approach could help identify narrow door openings along an escape route.
+Coming from Advanced Building Design, I was used to working with BIM and IFC mainly to model and view buildings. I had barely used Python. During this course, I started to see an IFC model as a source of data I could use to answer design questions.
 
-My biggest struggle was understanding what the assignments expected. I often felt lost about where to start or what a finished submission should look like. I mainly used AI to break the briefs down into steps I could work through. For example, it helped me connect the course starter’s reusable functions and JSON outputs to the full corridor tool we had already built. That helped me move forward, and it showed me that I still need to get better at judging what’s enough for a submission.
+A4 is where that clicked for me. Our tool read an IFC model, estimated room occupancy, and flagged corridors for review. I was surprised when it found a section of the ground-floor corridor that measured 1.20 m against our 1.30 m screening reference. That 10 cm difference gave us a specific place to look at more closely on the plan. I’d like to explore whether the same approach could help us identify narrow door openings along an escape route.
 
-In our group, we split the work and reviewed each other’s parts. I worked on organising the A4 functions and matching their outputs to the blocks in our node-comply diagram. Working through the occupancy and doorway logic together helped me understand why the room estimates and room-to-corridor connections had to fit together. To estimate how many people would use a corridor, we first had to work out which rooms fed into it
+The hardest part of the course was understanding what the assignments expected. I often felt lost about where to start or how much detail to include. Seeing an example of a finished submission early on would have helped me judge whether I was on the right track.
+
+In our group, we divided the work and reviewed each other’s parts. I worked on organising the A4 functions and matching their outputs to the blocks in our node-comply diagram. Putting the tool together helped me understand how much the result depended on connecting different pieces of information. An estimate of how many people are in a room only helps us assess a corridor once we know whether that room feeds into it. That’s what I’d like to take forward from the course: using the information in a BIM model to make better-informed design decisions
 
 
 
