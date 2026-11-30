@@ -20,8 +20,13 @@
 
 ### 1.1 Albert – Individual Reflection
 
+Before this course, most of my BIM and IFC experience came from Advanced Building Design, and I'd barely touched Python. A4 taught me the most, because I got to use a real Python tool on an actual building design problem. Watching it read an IFC model, estimate how many people would be in each room, and flag a corridor for review showed me what programming can do in BIM.
 
+The hardest part was figuring out what the assignments wanted from us. I often didn't know where to start or what the final submission should look like. I used AI mostly to make sense of the instructions and break them into smaller steps I could actually work through.
 
+I really liked working with my group. We split up the work and then checked and built on each other's parts. That mattered most in A4, where everything had to come together into one working tool.
+
+What I want to take forward is working with data in BIM. I think it's pretty cool that information already sitting in a model can help answer a design question, like which corridor deserves a closer look. A4 made me curious about what else we could answer the same way.
 
 
 
